@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Designed Life | Zephoria 2K26</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">AI-Designed Life</a>
+  <nav>
+    <a href="#overview">Overview</a><a href="#heritage">Heritage</a><a href="#pipeline">Pipeline</a><a href="#designer">Tablet designer</a><a href="#lab">Screening lab</a>
+    <a href="#results">Results</a><a href="#future">Future</a><a href="#refs">References</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-copy">
+    <p class="chip">Zephoria 2K26 paper presentation</p>
+    <h1>AI-Designed Life</h1>
+    <p class="lead">Ancient healing wisdom, DNA and AI, working together to design the medicines of tomorrow.</p>
+    <div class="team">
+      <span>Ramu BadriNadh</span><span>Vishal K</span><span>Midhulesh S</span>
+    </div>
+    <p class="inst">Computer Science and Engineering, GRT Institute of Engineering and Technology</p>
+    <a class="btn" href="#designer">Design a tablet</a>
+  </div>
+  <canvas id="helix" aria-label="Rotating DNA double helix with coloured base pairs" role="img"></canvas>
+</section>
+
+<section id="overview" class="panel">
+  <h2>Why this matters</h2>
+  <div class="cols">
+    <div>
+      <h3>Abstract</h3>
+      <p>Bringing a new drug to market can take over a decade and cost billions. AI models now read protein sequences, predict 3D structures and score millions of molecules in silico, so labs test only the strongest candidates. This paper reviews how that workflow works and where it is heading.</p>
+      <h3>Problem</h3>
+      <p>Traditional discovery relies on slow trial and error. The search space of possible molecules and protein sequences is far too large to explore by hand.</p>
+    </div>
+    <div>
+      <h3>Objectives</h3>
+      <ol class="obj">
+        <li>Explain how biological data feeds machine learning models.</li>
+        <li>Show how AI finds disease targets and screens drug molecules.</li>
+        <li>Show how AI predicts and redesigns protein structure and function.</li>
+        <li>Discuss validation, limits and future scope.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="heritage" class="panel kolam">
+  <h2>From palm leaf to protein</h2>
+  <p class="sub">India has healed with plants for thousands of years. AI now lets us ask which molecules inside those plants actually work, and why.</p>
+  <ol class="time">
+    <li><h3>Ancient texts</h3><p>The Charaka and Sushruta Samhitas of Ayurveda record a huge range of medicinal plants and how to prepare them.</p></li>
+    <li><h3>Siddha tradition</h3><p>In Tamil Nadu, Siddha healers passed down remedies on palm leaf manuscripts, using herbs such as manjal (turmeric) and nilavembu.</p></li>
+    <li><h3>Modern chemistry</h3><p>Scientists isolated active molecules from these herbs, for example curcumin from turmeric.</p></li>
+    <li><h3>The AI era</h3><p>Models read the DNA of a disease target, predict its protein and test thousands of herb-inspired molecules on a computer first.</p></li>
+  </ol>
+</section>
+
+<section id="pipeline" class="panel">
+  <h2>The AI workflow</h2>
+  <p class="sub">Select a stage to see what happens in it.</p>
+  <div class="steps" id="steps" role="tablist"></div>
+  <div class="detail" id="detail" aria-live="polite"></div>
+</section>
+
+<section id="designer" class="panel">
+  <h2>AI tablet designer</h2>
+  <p class="sub">Pick a disease. The AI reads the target gene, translates it into a protein, then designs a tablet around a heritage-inspired molecule. This is an educational simulation, not medical advice. Real medicines need lab and clinical trials.</p>
+  <div class="chips" id="dis" role="tablist"></div>
+  <div class="design">
+    <div class="pillbox"><div class="pill" id="pill"><span class="l"></span><span class="r"></span></div><p id="pname">Choose a disease to begin</p></div>
+    <div class="facts" id="facts"></div>
+  </div>
+  <div class="dna" id="dna" aria-live="polite"></div>
+</section>
+
+<section id="lab" class="panel">
+  <h2>Virtual screening lab</h2>
+  <p class="sub">48 candidate molecules are scored on binding, stability and toxicity. This is simulated demo data that shows the idea, not real chemistry.</p>
+  <div class="lab-bar">
+    <button class="btn" id="run">Run screen</button>
+    <button class="btn ghost" id="reset">Reset</button>
+    <span id="status">Ready</span>
+  </div>
+  <div class="lab">
+    <div class="grid" id="grid"></div>
+    <div class="rank"><h3>Top candidates</h3><ol id="rank"><li class="empty">Run the screen to rank candidates.</li></ol></div>
+  </div>
+</section>
+
+<section id="results" class="panel">
+  <h2>Results and discussion</h2>
+  <p class="sub">Illustrative relative-impact score of each stage in the workflow (0 to 100).</p>
+  <div class="bars" id="bars"></div>
+</section>
+
+<section id="future" class="panel">
+  <h2>Conclusion and future scope</h2>
+  <div class="cols">
+    <div><h3>Conclusion</h3><p>AI turns drug discovery and protein engineering from a search by chance into a guided design process. It shortens timelines, cuts cost and opens protein designs that nature never made. Lab validation stays essential.</p></div>
+    <div><h3>Future scope</h3><ul class="obj">
+      <li>De novo enzymes for medicine and clean industry.</li>
+      <li>Personalised therapies designed from a patient's genome.</li>
+      <li>Closed loops where AI proposes, robots test and results retrain the model.</li></ul></div>
+  </div>
+</section>
+
+<section id="refs" class="panel">
+  <h2>References</h2>
+  <ul class="refs">
+    <li>Koh, H. Y. et al. (2025). AI-driven protein design. <em>Nature Reviews Bioengineering</em>, 3, 1034–1056.</li>
+    <li>Notin, P. et al. (2024). Machine learning for functional protein design. <em>Nature Biotechnology</em>, 42, 216–228.</li>
+    <li>Chu, A. E. et al. (2024). Sparks of function by de novo protein design. <em>Nature Biotechnology</em>, 42, 203–215.</li>
+  </ul>
+  <p class="thanks">Thank you. Questions and discussion welcome.</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
